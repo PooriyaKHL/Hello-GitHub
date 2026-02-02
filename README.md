@@ -1,2 +1,3 @@
-# Hello-GitHub
-My First GitHub repository &amp; AI
+# Hello, im pooriya.
+Learning Cybersecurity and AI.
+My First project on GitHub.
